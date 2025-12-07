@@ -1,0 +1,20 @@
+# --- Python Temel Dosyalar ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+
+# --- PyCharm Ayarları ---
+.idea/
+
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+
+# --- İşletim Sistemi ---
+.DS_Store
+Thumbs.db
